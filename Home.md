@@ -11,6 +11,8 @@
 - [Add Customer (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-az-function/wiki)
 - [Add Customer Address (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-address-az-function/wiki)
  
+- [Gateway (Api)](https://github.com/HammerheadShark666/mos-gateway-api/wiki)
+
 - [Authentication (Api)](https://github.com/HammerheadShark666/mos-authentication-api/wiki)
 - [Customer (Api)](https://github.com/HammerheadShark666/mos-customer-api/wiki)
 - [Customer Address (Api)](https://github.com/HammerheadShark666/mos-customer-address-api/wiki)
