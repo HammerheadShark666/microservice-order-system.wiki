@@ -21,7 +21,7 @@
 
 - [Order (Api)](https://github.com/HammerheadShark666/mos-order-api/wiki) 
 - [Order Completed (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-completed-az-function/wiki)
-- [Order History Added (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-history-az-function/wiki)
+- [Order History Added (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-history-added-az-function/wiki)
 
 - [Order History (Api)](https://github.com/HammerheadShark666/mos-order-history-api/wiki)
  
