@@ -17,7 +17,7 @@
 - [Customer (Api)](https://github.com/HammerheadShark666/mos-customer-api/wiki)
 - [Customer Address (Api)](https://github.com/HammerheadShark666/mos-customer-address-api/wiki)
   
-- [Book (Api)](https://github.com/HammerheadShark666/mos-book-api/wiki)
+- [Book (Api)](https://github.com/HammerheadShark666/mos-books-api/wiki)
 
 - [Order (Api)](https://github.com/HammerheadShark666/mos-order-api/wiki) 
 - [Order Completed (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-completed-az-function/wiki)
