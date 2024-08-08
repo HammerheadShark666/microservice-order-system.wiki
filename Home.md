@@ -1,8 +1,27 @@
 ### Microservice Order System - Overview
 
+ 
+
+![Microservice Order System Architecture](https://github.com/user-attachments/assets/770d7188-79f1-42b7-a8c9-e808756b4aeb)
 
 
+### Microservice Order System - Git Repositories
 
+- [Register (Azure Function - Http Trigger)](https://github.com/HammerheadShark666/mos-register-az-function/wiki)
+- [Add Customer (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-az-function/wiki)
+- [Add Customer Address (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-address-az-function/wiki)
+ 
+- [Authentication (Api)](https://github.com/HammerheadShark666/mos-authentication-api/wiki)
+- [Customer (Api)](https://github.com/HammerheadShark666/mos-customer-api/wiki)
+- [Customer Address (Api)](https://github.com/HammerheadShark666/mos-customer-address-api/wiki)
+  
+- [Book (Api)](https://github.com/HammerheadShark666/mos-book-api/wiki)
 
+- [Order (Api)](https://github.com/HammerheadShark666/mos-order-api/wiki) 
+- [Order Completed (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-completed-az-function/wiki)
+- [Order History Added (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-history-az-function/wiki)
 
-![Microservice Order System Architecture](https://github.com/user-attachments/assets/981561e2-6882-497d-8046-5c2a0269e560)
+- [Order History (Api)](https://github.com/HammerheadShark666/mos-order-history-api/wiki)
+ 
+- [Books (GRPC)](https://github.com/HammerheadShark666/mos-books-grpc/wiki)
+- [Customer Address (GRPC)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
