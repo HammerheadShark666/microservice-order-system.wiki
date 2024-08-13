@@ -5,7 +5,7 @@ The Microservice Order System (MOS) is the backend of an ordering system that de
 The main functionality of the system allows customers to register and order books.  On the admin side, books can be added and orders can be completed.
  
 It is built using .NET 8 (C#), with an Sql Server database and is hosted on Azure.
-
+ 
 &nbsp;  
 
 ## Microservice Order System - Architecture
@@ -34,51 +34,62 @@ In this microservices example, a single database is used, in a real system each 
 
 ![Microservice Order System Architecture](https://github.com/user-attachments/assets/770d7188-79f1-42b7-a8c9-e808756b4aeb)
 
- 
-***
-
-
-
+&nbsp;  
 
 ## Microservice Order System 
 
-
 ### Register 
-### Authentication   
-### Customer 
-### Customer-address 
-### Order 
-### Order-history 
-### Book 
-
-
-
 
 - [Register (Azure Function - Http Trigger)](https://github.com/HammerheadShark666/mos-register-az-function/wiki)
-- [Add Customer (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-az-function/wiki)
-- [Add Customer Address (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-address-az-function/wiki)
- 
-- [Gateway (Api)](https://github.com/HammerheadShark666/mos-gateway-api/wiki)
+
+### Authentication   
 
 - [Authentication (Api)](https://github.com/HammerheadShark666/mos-authentication-api/wiki)
+
+### Customer 
+
 - [Customer (Api)](https://github.com/HammerheadShark666/mos-customer-api/wiki)
+- [Add Customer (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-az-function/wiki)
+
+### Customer-address 
+
 - [Customer Address (Api)](https://github.com/HammerheadShark666/mos-customer-address-api/wiki)
-  
-- [Book (Api)](https://github.com/HammerheadShark666/mos-books-api/wiki)
-
-- [Order (Api)](https://github.com/HammerheadShark666/mos-order-api/wiki) 
-- [Order Completed (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-completed-az-function/wiki)
-- [Order History Added (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-history-added-az-function/wiki)
-
-- [Order History (Api)](https://github.com/HammerheadShark666/mos-order-history-api/wiki)
- 
-- [Books (GRPC)](https://github.com/HammerheadShark666/mos-books-grpc/wiki)
+- [Add Customer Address (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-address-az-function/wiki) 
 - [Customer Address (GRPC)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
 
+### Order 
 
+- [Order (Api)](https://github.com/HammerheadShark666/mos-order-api/wiki) 
+- [Order History Added (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-history-added-az-function/wiki)
+
+### Order-history 
+
+- [Order History (Api)](https://github.com/HammerheadShark666/mos-order-history-api/wiki)
+- [Order Completed (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-order-completed-az-function/wiki)
+
+### Book 
+
+- [Book (Api)](https://github.com/HammerheadShark666/mos-books-api/wiki)
+- [Books (GRPC)](https://github.com/HammerheadShark666/mos-books-grpc/wiki)
+
+
+### Gateway
+
+- [Gateway (Api)](https://github.com/HammerheadShark666/mos-gateway-api/wiki)
+  
+
+### Database
+ 
 - [Database](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
 
+### Hosting
+ 
 - [Azure Hosting](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+
+### Continuous Integration and Continuous Delivery (CICD)
+
+- [Continuous Integration and Continuous Delivery (CICD)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+
 
 Web Apps
 Networking
@@ -86,5 +97,4 @@ Functions
 Service Bus Queue
 
 
-- [Continuous Integration and Continuous Delivery (CICD)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
 
