@@ -34,5 +34,11 @@
 
 - [Azure Hosting](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
 
+Web Apps
+Networking
+Functions
+Service Bus Queue
+
+
 - [Continuous Integration and Continuous Delivery (CICD)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
 
