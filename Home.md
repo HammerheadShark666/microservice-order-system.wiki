@@ -88,7 +88,7 @@ In this microservices example, a single database is used, in a real system each 
 
 ### Continuous Integration and Continuous Delivery (CICD)
 
-- [Continuous Integration and Continuous Delivery (CICD)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+- [Continuous Integration and Continuous Delivery (CICD)](/.Continuous-Integration-and-Continuous-Delivery)
 
 
 Web Apps
