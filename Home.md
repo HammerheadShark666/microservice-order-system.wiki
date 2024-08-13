@@ -1,6 +1,13 @@
 ### Microservice Order System - Overview
 
+The Microservice Order System (MOS) is the backend of an ordering system that demonstrates microservices and cloud technologies.
  
+It is built using .NET 8 (C#), with an Sql Server database and is hosted on Azure.
+ 
+
+***
+
+
 ### Microservice Order System - Architecture
 
 ![Microservice Order System Architecture](https://github.com/user-attachments/assets/770d7188-79f1-42b7-a8c9-e808756b4aeb)
