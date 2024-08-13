@@ -27,10 +27,10 @@ Service bus queues are used to hold messages for Azure Functions to process.
 GRPC calls allow microservices to communicate directly with each other.
 
 The microservice APIs are accessed via a gateway API.
+ 
+In this microservices example, a single Sql Server database is used, in a real system each area might have it's own database.
 
 The diagram below shows how the microservice areas and how they interact with each other.
-
-In this microservices example, a single database is used, in a real system each area might have it's own database.
 
 &nbsp;  
 
