@@ -32,11 +32,11 @@ The diagram below shows how the microservice areas and how they interact with ea
 
 In this microservices example, a single database is used, in a real system each area might have it's own database.
 
-<pre>
+&nbsp;  
 
 ![Microservice Order System Architecture](https://github.com/user-attachments/assets/770d7188-79f1-42b7-a8c9-e808756b4aeb)
 
-
+ 
 ***
 
 
