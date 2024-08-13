@@ -91,12 +91,3 @@ The diagram below shows how the microservice areas and how they interact with ea
 ### Continuous Integration and Continuous Delivery (CICD)
 
 - [Continuous Integration and Continuous Delivery (CICD)](./Continuous-Integration-and-Continuous-Delivery-(CICD))
-
-
-Web Apps
-Networking
-Functions
-Service Bus Queue
-
-
-
