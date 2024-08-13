@@ -1,16 +1,14 @@
-### Microservice Order System - Overview
+## Microservice Order System - Overview
 
 The Microservice Order System (MOS) is the backend of an ordering system that demonstrates microservices and cloud technologies.
 
 The main functionality of the system allows customers to register and order books.  On the admin side, books can be added and orders can be completed.
  
 It is built using .NET 8 (C#), with an Sql Server database and is hosted on Azure.
- 
 
-***
+&nbsp;  
 
-
-### Microservice Order System - Architecture
+## Microservice Order System - Architecture
 
 The system is made of 7 microservice areas:	
 
@@ -42,7 +40,19 @@ In this microservices example, a single database is used, in a real system each 
 
 
 
-### Microservice Order System - Git Repositories
+## Microservice Order System 
+
+
+### Register 
+### Authentication   
+### Customer 
+### Customer-address 
+### Order 
+### Order-history 
+### Book 
+
+
+
 
 - [Register (Azure Function - Http Trigger)](https://github.com/HammerheadShark666/mos-register-az-function/wiki)
 - [Add Customer (Azure Function - Service Bus Trigger)](https://github.com/HammerheadShark666/mos-customer-az-function/wiki)
