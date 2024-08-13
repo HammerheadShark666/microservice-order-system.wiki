@@ -84,7 +84,7 @@ In this microservices example, a single database is used, in a real system each 
 
 ### Hosting
  
-- [SwanSong.Api](./Azure Hosting)
+- [Azure Hosting](./Azure Hosting)
 
 ### Continuous Integration and Continuous Delivery (CICD)
 
