@@ -80,7 +80,7 @@ In this microservices example, a single database is used, in a real system each 
 
 ### Database
  
-- [Database](/.Database)
+- [Database](./Database)
 
 ### Hosting
  
@@ -88,7 +88,7 @@ In this microservices example, a single database is used, in a real system each 
 
 ### Continuous Integration and Continuous Delivery (CICD)
 
-- [Continuous Integration and Continuous Delivery (CICD)](/.Continuous-Integration-and-Continuous-Delivery-(CICD))
+- [Continuous Integration and Continuous Delivery (CICD)](./Continuous-Integration-and-Continuous-Delivery-(CICD))
 
 
 Web Apps
