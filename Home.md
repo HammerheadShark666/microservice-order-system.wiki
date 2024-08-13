@@ -84,7 +84,7 @@ In this microservices example, a single database is used, in a real system each 
 
 ### Hosting
  
-- [Azure Hosting](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+- [SwanSong.Api](./Azure Hosting)
 
 ### Continuous Integration and Continuous Delivery (CICD)
 
