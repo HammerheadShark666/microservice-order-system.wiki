@@ -28,3 +28,11 @@
  
 - [Books (GRPC)](https://github.com/HammerheadShark666/mos-books-grpc/wiki)
 - [Customer Address (GRPC)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+
+
+- [Database](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+
+- [Azure Hosting](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+
+- [Continuous Integration and Continuous Delivery (CICD)](https://github.com/HammerheadShark666/mos-customer-address-grpc/wiki)
+
