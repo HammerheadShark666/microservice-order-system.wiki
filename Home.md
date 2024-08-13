@@ -20,9 +20,11 @@ The system is made of 7 microservice areas:
 * Order-history 
 * Book 
  
-The areas are made of APIs, Azure Functions and Google Remote Procedure Calls (GRPC).
+The areas are made up of APIs, Azure Functions and Google Remote Procedure Calls (GRPC).
 
 Service bus queues are used to hold messages for Azure Functions to process.
+
+GRPC calls allow microservices to communicate directly with each other.
 
 The microservice APIs are accessed via a gateway API.
 
