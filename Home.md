@@ -4,7 +4,7 @@ The Microservice Order System (MOS) is the backend of an ordering system that de
 
 The main functionality of the system allows customers to register and order books.  On the admin side, books can be added and orders can be completed.
  
-It is built using .NET 8 (C#), with an Sql Server database and is hosted on Azure.
+Built using .NET 8 (C#), with an Sql Server database and hosted on Azure.
  
 &nbsp;  
 
