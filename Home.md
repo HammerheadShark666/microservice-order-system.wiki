@@ -30,7 +30,7 @@ The microservice APIs are accessed via a gateway API.
  
 In this microservices example, a single Sql Server database is used, in a real system each area might have it's own database.
 
-The diagram below shows how the microservice areas and how they interact with each other.
+The diagram below shows the microservice areas and how they interact with each other.
 
 &nbsp;  
 
