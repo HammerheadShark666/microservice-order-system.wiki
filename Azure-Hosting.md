@@ -19,19 +19,42 @@ The Apis are hosted in containers on a Linux operating system.
  
 <img src="https://github.com/user-attachments/assets/638dc982-656a-44cf-9fab-03ea5581105f" width="80%"/>
 
+&nbsp;  
+
+The Api App Services all have the same App Service Plan.
+
+<img src="https://github.com/user-attachments/assets/291fb62c-c6cd-4b26-ac36-2c7edab9699b" width="80%"/>
+ 
 #### Grpc App Services
 
-The Gprc are hosted on a Linux operating system.
+The Gprc App Services are hosted on a Linux operating system.
 
 <img src="https://github.com/user-attachments/assets/8b592a1e-0edb-403c-b94e-62e73ebc3dde" width="90%"/>
+
+&nbsp;  
+
+The Gprc App Services all have the same App Service Plan.
+
+<img src="https://github.com/user-attachments/assets/7096421f-2327-469f-b29c-7e988c1ef09b" width="25%"/>
+
+### Azure Functions  
+
+There are 5 Azure Functions.
+
+<img src="https://github.com/user-attachments/assets/30420382-3b3e-4c2a-b05f-9373d5decaa0" width="100%"/>  
+
+&nbsp;  
+
+The Azure Functions all have the same App Service Plan.
+
+<img src="https://github.com/user-attachments/assets/62623c00-320a-41cd-b9c3-e39d758eadca" width="50%"/>  
+
+
 
 ### Application Insights
 
 <img src="https://github.com/user-attachments/assets/6f240876-c6cd-45ba-a737-ff182c037a43" width="100%"/>  
 
-### Azure Functions  
-
-<img src="https://github.com/user-attachments/assets/30420382-3b3e-4c2a-b05f-9373d5decaa0" width="100%"/>  
 
 ### Container Registry
 
