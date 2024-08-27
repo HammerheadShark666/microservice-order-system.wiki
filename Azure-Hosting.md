@@ -67,9 +67,9 @@ The APIs are all contained with in a Virtual Network.  Only prod-ap-ms-order-api
 
 <img src="https://github.com/user-attachments/assets/d5e5c542-4ced-47fd-ac4c-0849deee1529" width="100%"/>  
 
-
-
 ### Storage Accounts 
+
+There are two Storage Accounts, one for App Services and one for Functions.
 
 <img src="https://github.com/user-attachments/assets/cb362aa0-4f0e-4c58-87df-47897d4b3f28" width="100%"/>  
 
