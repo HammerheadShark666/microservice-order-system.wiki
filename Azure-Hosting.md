@@ -59,12 +59,16 @@ The APIs, functions and Grpc resources have Application Insights monitoring them
 
 The API container images are stored in the Container Register and are used when deploying APIs via CICD.
  
-<img src="https://github.com/user-attachments/assets/ba62da6c-180f-43c1-b0f1-cd54955252f8" width="35%"/> 
+<img src="https://github.com/user-attachments/assets/ba62da6c-180f-43c1-b0f1-cd54955252f8" width="40%"/> 
    
 ### Virtual Network
-
-<img src="https://github.com/user-attachments/assets/5c93cda5-98bb-409f-b74f-7de32ad2db2d" width="100%"/>  
  
+The APIs are all contained with in a Virtual Network.  Only prod-ap-ms-order-api-gateway has full public access, the other APIs can only be accessed within the Virtual Network.  Which means that public access to the APIs can only be done through the prod-ap-ms-order-api-gateway API.
+
+<img src="https://github.com/user-attachments/assets/d5e5c542-4ced-47fd-ac4c-0849deee1529" width="100%"/>  
+
+
+
 ### Storage Accounts 
 
 <img src="https://github.com/user-attachments/assets/cb362aa0-4f0e-4c58-87df-47897d4b3f28" width="100%"/>  
