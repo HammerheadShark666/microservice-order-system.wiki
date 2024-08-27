@@ -1,14 +1,29 @@
 
+### Overview
+
+The microservice resources are hosted on Azure.
+
 ### App Service Plans
 
+There are three App Service Plans, one each for the Apis, functions and Grpc calls.
 
-<img src="https://github.com/user-attachments/assets/29d04152-150b-4ace-b55c-77ace0dbe375" width="100%"/>  
-
-
+<img src="https://github.com/user-attachments/assets/068341e3-df7e-438c-b59c-159ad1181474" width="100%"/>  
+ 
 ### App Services
 
-<img src="https://github.com/user-attachments/assets/ff43a7e8-2457-4494-b9b6-3ecde2313bee" width="100%"/>  
+There are two sets of App Services, one for the Apis and one for the Grpc calls.
 
+#### Api App Services
+
+The Apis are hosted in containers on a Linux operating system.
+ 
+<img src="https://github.com/user-attachments/assets/638dc982-656a-44cf-9fab-03ea5581105f" width="80%"/>
+
+#### Grpc App Services
+
+The Gprc are hosted on a Linux operating system.
+
+<img src="https://github.com/user-attachments/assets/8b592a1e-0edb-403c-b94e-62e73ebc3dde" width="90%"/>
 
 ### Application Insights
 
