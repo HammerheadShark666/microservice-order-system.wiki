@@ -1,27 +1,27 @@
 
 ### Overview
 
-The microservice resources are hosted on Azure.
+The microservice resources are hosted on Azure in the UK South region.
 
 ### App Service Plans
 
-There are three App Service Plans, one each for the Apis, functions and Grpc calls.
+There are three App Service Plans, one each for the APIs, functions and Grpc calls.
 
 <img src="https://github.com/user-attachments/assets/068341e3-df7e-438c-b59c-159ad1181474" width="100%"/>  
  
 ### App Services
 
-There are two sets of App Services, one for the Apis and one for the Grpc calls.
+There are two sets of App Services, one for the APIs and one for the Grpc calls.
 
-#### Api App Services
+#### API App Services
 
-The Apis are hosted in containers on a Linux operating system.
+The APIs are hosted in containers on a Linux operating system.
  
 <img src="https://github.com/user-attachments/assets/638dc982-656a-44cf-9fab-03ea5581105f" width="80%"/>
 
 &nbsp;  
 
-The Api App Services all have the same App Service Plan.
+The API App Services have the same App Service Plan.
 
 <img src="https://github.com/user-attachments/assets/291fb62c-c6cd-4b26-ac36-2c7edab9699b" width="80%"/>
  
@@ -33,7 +33,7 @@ The Gprc App Services are hosted on a Linux operating system.
 
 &nbsp;  
 
-The Gprc App Services all have the same App Service Plan.
+The Gprc App Services have the same App Service Plan.
 
 <img src="https://github.com/user-attachments/assets/7096421f-2327-469f-b29c-7e988c1ef09b" width="25%"/>
 
@@ -45,18 +45,19 @@ There are 5 Azure Functions.
 
 &nbsp;  
 
-The Azure Functions all have the same App Service Plan.
+The Azure Functions have the same App Service Plan.
 
 <img src="https://github.com/user-attachments/assets/62623c00-320a-41cd-b9c3-e39d758eadca" width="50%"/>  
-
-
-
+ 
 ### Application Insights
 
+The APIs, functions and Grpc resources have Application Insights monitoring them.
+
 <img src="https://github.com/user-attachments/assets/6f240876-c6cd-45ba-a737-ff182c037a43" width="100%"/>  
-
-
+ 
 ### Container Registry
+
+The API container images are stored in the Container Register and are used when deploying APIs via CICD.
 
 <img src="https://github.com/user-attachments/assets/baac2ca9-94d5-4452-914a-3c310cfd9199" width="100%"/>  
 
