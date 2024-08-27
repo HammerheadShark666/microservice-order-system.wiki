@@ -58,9 +58,9 @@ The APIs, functions and Grpc resources have Application Insights monitoring them
 ### Container Registry
 
 The API container images are stored in the Container Register and are used when deploying APIs via CICD.
-
-<img src="https://github.com/user-attachments/assets/baac2ca9-94d5-4452-914a-3c310cfd9199" width="100%"/>  
-
+ 
+<img src="https://github.com/user-attachments/assets/ba62da6c-180f-43c1-b0f1-cd54955252f8" width="35%"/> 
+   
 ### Virtual Network
 
 <img src="https://github.com/user-attachments/assets/5c93cda5-98bb-409f-b74f-7de32ad2db2d" width="100%"/>  
