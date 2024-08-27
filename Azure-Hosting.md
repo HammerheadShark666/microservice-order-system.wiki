@@ -76,10 +76,17 @@ There are two Storage Accounts, one for App Services and one for Functions.
 
 ### Service Bus
 
+A single Service Bus Namespace is used for the system.
+
 <img src="https://github.com/user-attachments/assets/4c29c5a0-a100-4c96-9227-254d2d539283" width="100%"/>  
 
-### Key Vault
+&nbsp;
 
+The Service Bus Namespace containers four queues.
+
+<img src="https://github.com/user-attachments/assets/e11eace2-370e-431f-95f7-5ead7c9ac96f" width="80%"/>  
+
+### Key Vault
 
 <img src="https://github.com/user-attachments/assets/97121164-1891-47f7-bd7c-29d7a589074d" width="100%"/>  
 
