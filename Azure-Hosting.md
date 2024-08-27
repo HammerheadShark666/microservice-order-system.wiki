@@ -88,6 +88,8 @@ The Service Bus Namespace containers four queues.
 
 ### Key Vault
 
+The key vault contains sensitive information that is used by the Microservice Order System.
+
 <img src="https://github.com/user-attachments/assets/97121164-1891-47f7-bd7c-29d7a589074d" width="100%"/>  
 
 
