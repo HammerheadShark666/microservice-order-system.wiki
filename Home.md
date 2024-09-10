@@ -84,6 +84,10 @@ The diagram below shows the microservice areas and how they interact with each o
  
 - [Database](./Database)
 
+### Managed Identity
+ 
+- [Managed Identity](./Managed-Identity)
+
 ### Hosting
  
 - [Azure Hosting](./Azure-Hosting) 
