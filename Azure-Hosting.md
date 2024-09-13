@@ -94,3 +94,14 @@ The key vault contains sensitive information that is used by the Microservice Or
 
 ### Managed Identity
 
+A managed identity has been setup to authenticate access between resources.
+
+<img src="https://github.com/user-attachments/assets/0bc0ab4a-d29a-48cc-831b-ee388ec9fb51" width="100%"/>
+
+&nbsp;
+
+The managed identity is used to provide access Web Apps/Functions and the Service Bus Namespace.
+
+<img src="https://github.com/user-attachments/assets/ca60c2cf-76c2-46cf-82bc-a3f4bb8cc7f3" width="100%"/>
+
+
