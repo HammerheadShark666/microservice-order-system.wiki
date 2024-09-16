@@ -100,7 +100,7 @@ A managed identity has been setup to authenticate access between resources.
 
 &nbsp;
 
-The managed identity is used to provide access Web Apps/Functions and the Service Bus Namespace.
+The managed identity is used to provide access between Web Apps/Functions and the Service Bus Namespace.
 
 <img src="https://github.com/user-attachments/assets/ca60c2cf-76c2-46cf-82bc-a3f4bb8cc7f3" width="100%"/>
 
