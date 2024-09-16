@@ -104,6 +104,8 @@ The managed identity is used to provide access Web Apps/Functions and the Servic
 
 <img src="https://github.com/user-attachments/assets/ca60c2cf-76c2-46cf-82bc-a3f4bb8cc7f3" width="100%"/>
 
+&nbsp;  
+
 The managed identity is also used to access the database.
 
 <img src="https://github.com/user-attachments/assets/0b857728-703f-4f3d-8659-36fe3d90bc95" width="100%"/>
