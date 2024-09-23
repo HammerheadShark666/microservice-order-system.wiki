@@ -14,3 +14,10 @@ The Microservice Order System (MOS) has six database, although for this example 
 The database is hosted on Azure in an Sql Server database.
 
 <img src="https://github.com/user-attachments/assets/f41508e6-d698-4a72-974b-fce5f0eae9c1" width="90%"></img>
+
+The Sql Server is accessed through managed identity
+
+<img src="https://github.com/user-attachments/assets/a92ef4bd-05c4-48f9-8607-8a0347bf8a43" width="60%"></img>
+
+
+
